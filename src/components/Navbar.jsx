@@ -152,6 +152,14 @@ Tincher
                     Requests
                   </button>
                 </Link>
+                <Link to="/premium">
+                  <button
+                    onClick={() => setShowDropdown(false)}
+                    className="w-full px-4 py-3 text-left text-sm  hover:bg-red-50"
+                  >
+                    Premium
+                  </button>
+                </Link>
 
                 {/* Logout */}
                 <button

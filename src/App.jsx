@@ -13,6 +13,8 @@ import Search from "./components/Search";
 import UserVerify from "./components/UserVerify";
 import OtpVerify from "./components/OtpVerify";
 import ResetPassword from "./components/ResetPassword";
+import Premium from "./components/Premium";
+import Chat from "./components/Chat";
 
 const App = () => {
   return (
@@ -30,6 +32,8 @@ const App = () => {
             <Route path="/profile" element={<Profile />} />
             <Route path="/connection" element={<Connections/>}/>
             <Route path="/request" element={<Requests/>}/>
+            <Route path="/premium" element={<Premium/>}/>
+            <Route path="/chat/:id" element={<Chat/>}/>
           </Route>
         </Routes>
       </BrowserRouter>
